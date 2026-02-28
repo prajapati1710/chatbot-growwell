@@ -1,0 +1,8 @@
+{
+  "name": "GrowWell ChatBot",
+  "description": "WhatsApp automation platform for e-commerce growth with AI auto-replies, smart booking, and bulk messaging.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
